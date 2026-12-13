@@ -2,8 +2,9 @@
 
 A Python command-line library manager supporting book addition, display, issuing, and returning with issued-book tracking.
 
-## 🔗 Repository & Quick Links
+## 🚀 Live Demo & Repository
 
+- **Live URL:** https://sakthi1848.github.io/Library-Management-System-Python-/
 - **Repository:** https://github.com/sakthi1848/Library-Management-System-Python-
 - **Main Source File:** [library.py](https://github.com/sakthi1848/Library-Management-System-Python-/blob/main/library.py)
 - **Author Profile:** https://github.com/sakthi1848
@@ -19,11 +20,16 @@ A Python command-line library manager supporting book addition, display, issuing
 | # | File | Language | Description |
 | --- | --- | --- | --- |
 | 1 | [library.py](https://github.com/sakthi1848/Library-Management-System-Python-/blob/main/library.py) | Python 3 | Interactive library issue/return CLI script |
+| 2 | [index.html](https://github.com/sakthi1848/Library-Management-System-Python-/blob/main/index.html) | HTML5 / CSS3 / JS | Interactive browser demo & simulator |
 
 ## 🛠️ Repository Structure
 
 ```text
 Library-Management-System-Python-/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
 ├── library.py
 └── README.md
 ```
@@ -41,6 +47,11 @@ python library.py
 - Python 3
 - Lists & Conditionals
 - CLI
+
+## ⚙️ Deployment
+
+- **Entry Point (`index.html`):** Interactive web simulation served at https://sakthi1848.github.io/Library-Management-System-Python-/
+- **GitHub Pages Workflow (`.github/workflows/deploy.yml`):** Automatically deploys the static web demo to GitHub Pages on every push to `main`.
 
 ## 👤 Author
 
