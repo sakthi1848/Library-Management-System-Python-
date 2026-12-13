@@ -7,7 +7,6 @@ A Python command-line library manager supporting book addition, display, issuing
 - **Repository:** https://github.com/sakthi1848/Library-Management-System-Python-
 - **Main Source File:** [library.py](https://github.com/sakthi1848/Library-Management-System-Python-/blob/main/library.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python library.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
